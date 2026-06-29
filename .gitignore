@@ -1,0 +1,29 @@
+# Video nguồn và video kết quả
+data/raw/*.mp4
+data/raw/*.avi
+data/raw/*.mov
+data/raw/*.mkv
+
+# Thư mục output sinh ra khi chạy code
+output/
+
+# Không đưa video báo cáo lên GitHub, nhưng vẫn giữ file Word
+Video+bao cao/*.mp4
+Video+bao cao/*.avi
+Video+bao cao/*.mov
+Video+bao cao/*.mkv
+
+# Thư mục cấu hình công cụ
+.agents/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+.venv/
+
+# File hệ thống
+Thumbs.db
+.DS_Store
